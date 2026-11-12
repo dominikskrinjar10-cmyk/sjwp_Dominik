@@ -1,0 +1,21 @@
+div{
+  width: 50%;
+  margin-left: 25%;
+
+}
+#tijelo{
+  background-color: black;
+}
+h1{
+   font-family: "Caveat", cursive;
+   color: white;
+   text-align: center;
+}
+h5{
+  color: white;
+  text-align: center;
+}
+#slika{
+  border: 5px solid white;
+  width: 100%;
+}
