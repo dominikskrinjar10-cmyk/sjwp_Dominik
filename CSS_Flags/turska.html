@@ -19,17 +19,39 @@
       top: 25%;
       left: 100px;
       height: 50%;
-      width: 150px;
+      width: 175px;
       border-radius: 50%;
     }
     .krugc{
       background-color: #FF0000;
       position: absolute;
-      top: 87px;
-      left: 90px;
-      width: 40%;
-      height: 150px;
-      border-radius: 50%;
+      left: 15%;
+      top: 0;
+      height: 100%;
+      width: 100%;
+      border-radius: 50%;   
+    }
+
+  .zvijezda{
+    background-color: #FFFFFF;
+    position: absolute;
+    left: 200px;
+    top: 145px;
+      width: 60px;
+      height: 60px;
+      clip-path: polygon(
+        50% 0%,
+        61% 35%,
+        98% 35%,
+        68% 57%,
+        79% 91%,
+        50% 70%,
+        21% 91%,
+        32% 57%,
+        2% 35%,
+        39% 35%
+      );
+      transform: rotate(-20deg);
     }
   </style>
 </head>
@@ -37,8 +59,9 @@
     <div class="crvena">
       <div class="krugb">
         <div class="krugc"></div>
+      </div>  
         <div class="zvijezda"></div>
-      </div>
+      
     </div>
 </body>
 </html>
