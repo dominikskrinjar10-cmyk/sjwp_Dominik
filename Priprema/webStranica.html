@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    html{
+      background-color: darkgray;
+    }
+    .podloga{
+      position: relative;
+      height: 350px;
+      width: 500px;
+      margin: 50%;
+      padding: 10px;
+      background-color: rgb(255, 255, 255);
+      border-radius: 20px;
+      contain: content;
+      box-shadow: 0, 5, 10 black;
+    }
+    .slika{
+        position: absolute;
+        align-content: center;
+        left: 0;
+        top: 0;
+        height: 340px ;
+        width: 240px;
+        contain: content;
+    }
+    .tekst{
+      position: absolute;
+      left: 250px;
+      top: 0px;
+      height: 340px;
+      width: 100%;
+      contain: content;
+    }
+
+    #plava{
+      color: rgb(75, 137, 184);
+      font-size: 30px;
+    }
+    .gumb{
+      position: absolute;
+      color: white;
+      background-color:rgb(33, 85, 196);
+      padding: 5px;
+      left: 0px;
+      top: 280px;
+      height: 50px;
+      width: 150px;
+      border-radius: 10px;
+      text-align: center;
+    }
+    h1{
+      font-size: 24px;
+    }
+    #tekst1{
+      font-size: 16px;
+      justify-content: start;
+    }
+    img{
+      height: 150px;
+    }
+  </style>
+</head>
+<body class="tijelo">
+  <div class="podloga">
+    <div class="slika" >
+      <img src="./laptop.jpg" alt="Slika laptopa">
+    </div>
+    <div class="tekst">
+      <h1>Prijenosno računalo</h1>
+      <p id="tekst1">Moćan i pouzdan laptop<br> za posao, školu i zabavu <br>Idealan izbor za sve koji<br> žele performanse i mobilnost<br></p>
+      <p id="plava">699$</p>
+      <div class="gumb"> 
+        <p>Saznaj više</p>
+      </div>
+    </div>
+  </div>
+  
+</body>
+</html>
